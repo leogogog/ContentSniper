@@ -1,0 +1,17 @@
+# Local settings (may contain personal paths)
+.claude/settings.local.json
+
+# Drafts (user content)
+drafts/
+
+# Agent memory (session-specific)
+memory/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
